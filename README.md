@@ -4,6 +4,8 @@
 
 **From pixels to animated vectors · De píxeles a vectores animados**
 
+**[Open AUTOMATA for free / Abrir AUTOMATA gratis](https://vector-motion-brutal.vercel.app/)**
+
 [English](#english) · [Español](#español) · [Support / Apoyar via PayPal](https://paypal.me/AutomataApp)
 
 ![Illustrative tracing demo / Demostración ilustrativa del trazado](assets/tracing-demo.svg)
@@ -23,7 +25,7 @@ AUTOMATA is an independent project designed to make vectorization and animated v
 - Provides a sound-enabled preview with an optional mute control.
 - Exports an editable SVG and a standalone animated HTML file without audio.
 
-The goal is to offer the web tool free of charge, without making donations a condition of use. The public launch is being prepared; this repository is dedicated to introducing the project, sharing its progress and building a supportive community.
+The web tool is free to use, without making donations a condition of use. This repository introduces the project, shares its progress and builds a supportive community.
 
 ### Support AUTOMATA — consider donating $1
 
@@ -52,7 +54,7 @@ AUTOMATA es un proyecto independiente creado para que la vectorización y la ani
 - Incluye una previsualización con sonido y la opción de desactivarlo.
 - Permite descargar un SVG editable y un HTML animado autónomo sin audio.
 
-El objetivo es ofrecer la herramienta web gratuitamente, sin condicionar su uso a ninguna donación. El lanzamiento público está en preparación; este repositorio está dedicado a presentar el proyecto, compartir sus avances y construir una comunidad de apoyo.
+La herramienta web es gratuita, sin condicionar su uso a ninguna donación. Este repositorio está dedicado a presentar el proyecto, compartir sus avances y construir una comunidad de apoyo.
 
 ### Apoya AUTOMATA — considera donar 1 dólar
 
@@ -72,6 +74,6 @@ Gracias por dedicar tiempo a conocer AUTOMATA y por apoyar el desarrollo indepen
 
 **AUTOMATA — Independent development / Desarrollo independiente**
 
-This is a project presentation repository. Source code publication and licensing details have not yet been announced.
+This is a project presentation repository. The Potrace-based engine is distributed under GPL-2.0. [Engine source and license notices](https://vector-motion-brutal.vercel.app/source.html).
 
-Este es un repositorio de presentación del proyecto. La publicación del código fuente y los detalles de su licencia aún no se han anunciado.
+Este es un repositorio de presentación del proyecto. El motor basado en Potrace se distribuye bajo GPL-2.0. [Código del motor y avisos de licencia](https://vector-motion-brutal.vercel.app/source.html).
