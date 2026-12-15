@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img" aria-label="Illustrative tracing animation">
+<title>AUTOMATA — illustrative vector tracing demo</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#42413d" stroke-width=".7"/></pattern><clipPath id="frame"><rect x="24" y="70" width="1072" height="320"/></clipPath></defs>
+<rect width="1120" height="460" fill="#191817"/><path d="M24 60H1096M24 405H1096" stroke="#73736d" stroke-width="1"/>
+<g font-family="monospace" font-size="14" fill="#deded5"><text x="24" y="38" font-size="18" font-weight="bold">AUTOMATA / VECTOR TRACE</text><text x="1096" y="38" text-anchor="end">DEMO · 12 S</text><text x="24" y="433">RASTER → BÉZIER → SVG</text><text x="1096" y="433" text-anchor="end">ILLUSTRATIVE ANIMATION</text></g>
+<g clip-path="url(#frame)">
+<rect x="24" y="70" width="1072" height="320" fill="url(#grid)"/>
+<path d="M560 70V390M24 230H1096" stroke="#757a77" stroke-dasharray="5 8" opacity=".7"/>
+<g fill="none" stroke="#f0efeb" stroke-width="2" stroke-linejoin="round">
+<path id="a" d="M390 320L560 112L730 320H665L560 189L455 320Z" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;.08;.57;.92;1" dur="12s" repeatCount="indefinite"/></path>
+<path id="b" d="M560 240L598 287L560 334L522 287Z" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;.43;.68;.92;1" dur="12s" repeatCount="indefinite"/></path>
+</g>
+<g fill="#efede7" opacity="0"><path d="M390 320L560 112L730 320H665L560 189L455 320Z"/><path d="M560 240L598 287L560 334L522 287Z" fill="#e33b20"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.67;.79;.92;1" dur="12s" repeatCount="indefinite"/></g>
+<g fill="#191817" stroke="#f0efeb" stroke-width="1.5" opacity="0"><rect x="386" y="316" width="8" height="8"/><rect x="556" y="108" width="8" height="8"/><rect x="726" y="316" width="8" height="8"/><rect x="661" y="316" width="8" height="8"/><rect x="556" y="185" width="8" height="8"/><rect x="451" y="316" width="8" height="8"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.12;.65;.76;1" dur="12s" repeatCount="indefinite"/></g>
+<g opacity="0"><path d="M0 0L2 21L8 15L16 20L20 15L11 8Z" fill="#8ecbe0" stroke="#191817"/><rect x="13" y="19" width="52" height="23" rx="3" fill="#8ecbe0"/><text x="20" y="35" font-family="monospace" font-size="12" fill="#191817">ANA</text><animateMotion path="M390 320L560 112L730 320L665 320L560 189L455 320L390 320" dur="12s" keyPoints="0;0;1;1" keyTimes="0;.08;.57;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.57;.72;1" dur="12s" repeatCount="indefinite"/></g>
+<g opacity="0"><path d="M0 0L2 21L8 15L16 20L20 15L11 8Z" fill="#e6b38d" stroke="#191817"/><rect x="13" y="19" width="58" height="23" rx="3" fill="#e6b38d"/><text x="20" y="35" font-family="monospace" font-size="12" fill="#191817">LUCA</text><animateMotion path="M560 240L598 287L560 334L522 287L560 240" dur="12s" keyPoints="0;0;1;1" keyTimes="0;.43;.68;1" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.42;.43;.68;.74;1" dur="12s" repeatCount="indefinite"/></g>
+</g><rect x="24" y="400" width="1072" height="4" fill="#393833"/><rect x="24" y="400" width="0" height="4" fill="#e33b20"><animate attributeName="width" from="0" to="1072" dur="12s" repeatCount="indefinite"/></rect>
+</svg>
