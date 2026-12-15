@@ -1,8 +1,14 @@
 # AUTOMATA
 
+![AUTOMATA](assets/automata.svg)
+
 **From pixels to animated vectors · De píxeles a vectores animados**
 
-[English](#english) · [Español](#español)
+[English](#english) · [Español](#español) · [Support / Apoyar via PayPal](https://paypal.me/AutomataApp)
+
+![Illustrative tracing demo / Demostración ilustrativa del trazado](assets/tracing-demo.svg)
+
+*Illustrative animation, not a recording of the live tool. / Animación ilustrativa, no una grabación de la herramienta.*
 
 ---
 
@@ -29,7 +35,7 @@ If AUTOMATA helps you, or if you believe in what I am building, please consider 
 
 If you cannot donate, you can still help by starring this repository, sharing AUTOMATA with others or offering constructive feedback. Donations are entirely optional and will never be required to use the tool.
 
-**Donation link:** coming soon. No payment is currently required or requested through this repository.
+**[Support AUTOMATA via PayPal](https://paypal.me/AutomataApp)** — suggested voluntary contribution: $1 USD. Enter any amount you wish to give.
 
 Thank you for taking the time to learn about AUTOMATA and for supporting independent development.
 
@@ -58,7 +64,7 @@ Si AUTOMATA te resulta útil o crees en lo que estoy construyendo, te invito a c
 
 Si no puedes donar, también puedes ayudar dando una estrella a este repositorio, compartiendo AUTOMATA o enviando comentarios constructivos. Las donaciones son completamente voluntarias y nunca serán un requisito para usar la herramienta.
 
-**Enlace de donación:** próximamente. Actualmente no se exige ni se solicita ningún pago a través de este repositorio.
+**[Apoyar AUTOMATA mediante PayPal](https://paypal.me/AutomataApp)** — aporte voluntario sugerido: 1 USD. Puedes ingresar la cantidad que desees aportar.
 
 Gracias por dedicar tiempo a conocer AUTOMATA y por apoyar el desarrollo independiente.
 
