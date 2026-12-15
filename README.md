@@ -10,18 +10,6 @@
 
 *Illustrative animation / Animación ilustrativa.*
 
-### Real AUTOMATA animation / Animación real de AUTOMATA
-
-**[Open the original interactive animation / Abrir la animación interactiva original](assets/automata-real.html)**
-
-[Download HTML / Descargar HTML](https://raw.githubusercontent.com/inteligenciaartificialsculpt-cell/AUTOMATA-/main/assets/automata-real.html)
-
-58.8 seconds · 15 phases · Original SVG paths · Playback, pause, restart and seek.
-
-58,8 segundos · 15 fases · Trazados SVG originales · Reproducción, pausa, reinicio y desplazamiento temporal.
-
-Download the HTML and open it in your browser to play it. / Descarga el HTML y ábrelo en tu navegador para reproducirlo.
-
 ---
 
 ## English
