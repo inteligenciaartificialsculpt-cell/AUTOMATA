@@ -6,6 +6,10 @@
 
 [English](#english) · [Español](#español) · [Support / Apoyar via PayPal](https://paypal.me/AutomataApp)
 
+![Illustrative tracing demo / Demostración ilustrativa del trazado](assets/tracing-demo.svg)
+
+*Illustrative animation / Animación ilustrativa.*
+
 ### Real AUTOMATA animation / Animación real de AUTOMATA
 
 **[Open the original interactive animation / Abrir la animación interactiva original](assets/automata-real.html)**
