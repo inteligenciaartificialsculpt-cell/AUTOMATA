@@ -6,9 +6,17 @@
 
 [English](#english) · [Español](#español) · [Support / Apoyar via PayPal](https://paypal.me/AutomataApp)
 
-![Illustrative tracing demo / Demostración ilustrativa del trazado](assets/tracing-demo.svg)
+### Real AUTOMATA animation / Animación real de AUTOMATA
 
-*Illustrative animation, not a recording of the live tool. / Animación ilustrativa, no una grabación de la herramienta.*
+**[Open the original interactive animation / Abrir la animación interactiva original](assets/automata-real.html)**
+
+[Download HTML / Descargar HTML](https://raw.githubusercontent.com/inteligenciaartificialsculpt-cell/AUTOMATA-/main/assets/automata-real.html)
+
+58.8 seconds · 15 phases · Original SVG paths · Playback, pause, restart and seek.
+
+58,8 segundos · 15 fases · Trazados SVG originales · Reproducción, pausa, reinicio y desplazamiento temporal.
+
+Download the HTML and open it in your browser to play it. / Descarga el HTML y ábrelo en tu navegador para reproducirlo.
 
 ---
 
