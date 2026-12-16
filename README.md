@@ -4,7 +4,7 @@
 
 **From pixels to animated vectors · De píxeles a vectores animados**
 
-**[Open AUTOMATA for free / Abrir AUTOMATA gratis](https://vector-motion-brutal.vercel.app/)**
+**[Open AUTOMATA for free / Abrir AUTOMATA gratis](https://automata-vector.vercel.app/)**
 
 [English](#english) · [Español](#español) · [Support / Apoyar via PayPal](https://paypal.me/AutomataApp)
 
@@ -74,6 +74,6 @@ Gracias por dedicar tiempo a conocer AUTOMATA y por apoyar el desarrollo indepen
 
 **AUTOMATA — Independent development / Desarrollo independiente**
 
-This is a project presentation repository. The Potrace-based engine is distributed under GPL-2.0. [Engine source and license notices](https://vector-motion-brutal.vercel.app/source.html).
+This is a project presentation repository. The Potrace-based engine is distributed under GPL-2.0. [Engine source and license notices](https://automata-vector.vercel.app/source.html).
 
-Este es un repositorio de presentación del proyecto. El motor basado en Potrace se distribuye bajo GPL-2.0. [Código del motor y avisos de licencia](https://vector-motion-brutal.vercel.app/source.html).
+Este es un repositorio de presentación del proyecto. El motor basado en Potrace se distribuye bajo GPL-2.0. [Código del motor y avisos de licencia](https://automata-vector.vercel.app/source.html).
