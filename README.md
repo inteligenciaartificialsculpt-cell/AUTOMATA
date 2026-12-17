@@ -4,7 +4,7 @@
 
 **From pixels to animated vectors · De píxeles a vectores animados**
 
-**[Open AUTOMATA for free / Abrir AUTOMATA gratis](https://automata-vector.vercel.app/)**
+**[Abrir AUTOMATA en español](https://automata-vector.vercel.app/) · [Open AUTOMATA in English](https://automata-vector.vercel.app/en.html)**
 
 [English](#english) · [Español](#español) · [Support / Apoyar via PayPal](https://paypal.me/AutomataApp)
 
