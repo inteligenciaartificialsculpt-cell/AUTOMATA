@@ -12,6 +12,8 @@
 
 *Illustrative animation / Animación ilustrativa.*
 
+[Ver la demostración completa (audio en español)](https://www.youtube.com/watch?v=fnrFIOfSkQA) · [Leer el tutorial en inglés en DEV](https://dev.to/automata_vector/from-png-to-editable-svg-watch-every-path-being-traced-2gio)
+
 ---
 
 ## English
